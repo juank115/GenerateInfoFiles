@@ -12,6 +12,9 @@ output/
 *.project
 .settings/
 
+# AI agent files (local-only)
+AGENTS.md
+
 # OS files
 .DS_Store
 Thumbs.db
